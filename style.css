@@ -1,0 +1,21 @@
+input{
+width:150px;
+height:100px;
+font-size:75px;
+border-radius:10px;
+margin:10px;
+background-color:#FB64B6;
+color:#B9F8CF;
+border-style:none;
+}
+
+#calform
+{
+text-align:center;
+margin top:20px;
+}
+h1{
+text-align: center;
+font-size:80px;
+margin-top:10px;
+}
